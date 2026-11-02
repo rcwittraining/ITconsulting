@@ -352,6 +352,8 @@
 .poc{display:grid;grid-template-columns:repeat(auto-fit,minmax(430px,1fr));gap:22px}
 .poc-card{background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .poc-shot{margin:0;aspect-ratio:16/9;background:var(--shaded);border-bottom:1px solid var(--line);display:grid;place-items:center;padding:13px}
+.poc-video{padding:0;background:#000}
+.poc-video iframe{width:100%;height:100%;border:0;display:block}
 .poc-shot img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:5px;box-shadow:0 1px 5px rgba(15,76,129,.16)}
 .poc-body{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
 .poc-tag{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
@@ -649,9 +651,8 @@
     <div class="s-head">
       <span class="eyebrow">Proof of work</span>
       <h2>Tooling built in the lab, not bought off the shelf</h2>
-      <p class="lead">Two proof-of-concept builds developed in-house on Red&nbsp;Hat Enterprise Linux with
-        Ansible, addressing problems mid-market estates routinely solve with spreadsheets or licences
-        they cannot justify. Both are running systems, not mockups.</p>
+      <p class="lead">Explore in-house tooling developed to address infrastructure challenges, including two
+        Red&nbsp;Hat Enterprise Linux and Ansible proof-of-concept builds and a custom AWS dashboard demonstration.</p>
     </div>
     <div class="poc">
       <article class="poc-card">
@@ -704,8 +705,20 @@
           </div>
         </div>
       </article>
+      <article class="poc-card">
+        <figure class="poc-shot poc-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/cit5dVzq5YY" title="RCW AWS Manager — custom AWS dashboard demonstration" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </figure>
+        <div class="poc-body">
+          <span class="poc-tag">AWS dashboard demonstration</span>
+          <h3>RCW AWS Manager</h3>
+          <p>Watch a demonstration of our custom dashboard created for AWS.</p>
+          <p><a href="https://www.youtube.com/watch?v=cit5dVzq5YY" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></p>
+          <div class="chips"><span class="chip">AWS</span><span class="chip">Custom dashboard</span><span class="chip">Video demonstration</span></div>
+        </div>
+      </article>
     </div>
-    <p class="poc-note"><strong>Scope note.</strong> Both are proof-of-concept builds running in a
+    <p class="poc-note"><strong>Scope note.</strong> The patcher and asset discovery tools are proof-of-concept builds running in a
       controlled lab, shown to evidence approach rather than to sell a product. Discovery-only
       inventory cannot report OS, serial or hardware detail, and a host absent from a sweep is not
       necessarily offline. Screenshots are from the lab environment using private addressing.</p>
