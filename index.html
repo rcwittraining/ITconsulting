@@ -366,6 +366,16 @@
 .poc .chip{padding:6px 13px;font-size:.775rem;font-weight:600;box-shadow:none;background:var(--blue-pale);border-color:#CFE2F5;color:var(--ink2)}
 .poc-note{margin:26px 0 0;padding:15px 18px;background:var(--shaded);border:1px solid var(--line);border-left:3px solid var(--blue-l);border-radius:8px;font-size:.855rem;color:var(--muted);max-width:860px}
 @media(max-width:900px){.poc{grid-template-columns:1fr}}
+
+  /* careers band */
+  .career-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:34px}
+  .career-card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:24px 26px;box-shadow:0 8px 26px rgba(15,76,129,.05)}
+  .career-card h3{font-size:1.02rem;margin:0 0 8px}
+  .career-card p{font-size:.9rem;color:var(--muted);line-height:1.62;margin:0}
+  .career-card a{color:var(--blue);font-weight:650;border-bottom:1px solid var(--blue-pale)}
+  .career-cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .career-note{font-size:.86rem;color:var(--muted2)}
+  @media(max-width:900px){.career-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -395,7 +405,7 @@
       <a href="#capabilities">Capabilities</a>
       <a href="#faq">FAQ</a>
       <a href="#about">About</a>
-      <a href="submit-resume.html">Submit Resume</a>
+      <a href="#careers">Careers</a> <a href="submit-resume.html">Submit Resume</a>
       <a class="btn btn-p" href="#contact">Get in touch</a>
     </nav>
   </div>
@@ -1004,6 +1014,42 @@
   </div>
 </section>
 
+
+<section class="shaded" id="careers" aria-labelledby="careers-title">
+  <div class="wrap">
+    <div class="s-head center">
+      <span class="eyebrow">Careers · Freshers welcome</span>
+      <h2 id="careers-title">Start your IT career with RCW IT Services</h2>
+      <p>Graduating in 2025 or 2026, or within your first year of experience? We take on freshers for
+         hands-on infrastructure roles — L1 support, desktop support, Linux and Windows administration,
+         and cloud traineeships — with mentoring from engineers who do the work every week.</p>
+    </div>
+    <div class="career-grid">
+      <div class="career-card">
+        <h3>Who we hire</h3>
+        <p>Freshers (0–1 year), final-year students, career switchers and experienced engineers looking for
+           freelance, contract or managed service work.</p>
+      </div>
+      <div class="career-card">
+        <h3>What helps your application</h3>
+        <p>Academic projects, internships, certifications in progress (RHCSA, CCNA, AZ-104, MD-102) and any
+           hands-on lab work you can talk through. Practice free on
+           <a href="https://www.rcwittraining.in/" target="_blank" rel="noopener">RCW IT Training</a>.</p>
+      </div>
+      <div class="career-card">
+        <h3>How to apply</h3>
+        <p>Upload your resume on the careers page — PDF, DOC or DOCX up to 10 MB. It reaches our
+           recruitment inbox immediately and stays on file for future openings.</p>
+      </div>
+    </div>
+    <div class="career-cta">
+      <a class="btn btn-p" href="submit-resume.html">Upload your resume
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <span class="career-note">Freshers: no login, no fee, about two minutes.</span>
+    </div>
+  </div>
+</section>
+
 <!-- CTA -->
 <div class="cta" id="contact">
   <div class="cta-bg"><img src="assets/datacenter.jpg" alt="" aria-hidden="true" loading="lazy" width="1408" height="768"></div>
@@ -1062,6 +1108,7 @@
         <li><a href="https://www.linkedin.com/in/pradeepmcp826/" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href="https://www.youtube.com/@RajuRishiDev" target="_blank" rel="noopener">YouTube</a></li>
         <li><a href="https://www.rcwittraining.in/" target="_blank" rel="noopener">RCW IT Training</a></li>
+        <li><a href="#careers">Careers &amp; freshers</a></li>
         <li><a href="submit-resume.html">Submit your resume</a></li>
         <li><a href="#contact">Request an assessment</a></li></ul></div>
     </div>

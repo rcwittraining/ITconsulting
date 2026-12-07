@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Submit Your Resume — RCW IT Consulting</title>
-<meta name="description" content="Candidates: submit your resume to RCW IT Consulting for freelance, contract and managed service opportunities. Share your name, email, mobile number and CV.">
+<title>Submit Your Resume — Freshers &amp; Experienced | RCW IT Services</title>
+<meta name="description" content="Upload your resume to RCW IT Services. Freshers (0–1 year) and experienced candidates can apply online — share your details, skills and CV (PDF, DOC, DOCX up to 10 MB) straight from our careers page.">
 <meta name="theme-color" content="#0F4C81">
-<meta property="og:title" content="Submit Your Resume — RCW IT Consulting">
-<meta property="og:description" content="Candidates: share your name, email, mobile number and CV for freelance, contract and managed service opportunities with RCW IT Consulting.">
+<meta property="og:title" content="Submit Your Resume — Freshers &amp; Experienced | RCW IT Services">
+<meta property="og:description" content="Freshers and experienced IT professionals: upload your CV to RCW IT Services for trainee, freelance, contract and managed service opportunities.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://itconsulting.rcwittraining.in/submit-resume.html">
 <meta property="og:image" content="https://itconsulting.rcwittraining.in/assets/hero-network.jpg">
@@ -18,10 +18,10 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Submit Your Resume — RCW IT Consulting",
+  "name": "Submit Your Resume — RCW IT Services",
   "url": "https://itconsulting.rcwittraining.in/submit-resume.html",
   "isPartOf": { "@type": "WebSite", "name": "RCW IT Consulting", "url": "https://itconsulting.rcwittraining.in/" },
-  "description": "Candidate resume submission page for RCW IT Consulting freelance, contract and managed service opportunities."
+  "description": "Online resume submission for freshers and experienced candidates applying to RCW IT Services for trainee, freelance, contract and managed service opportunities."
 }
 </script>
 <style>
@@ -178,6 +178,34 @@
     .apply{padding:44px 0 64px}
   }
   @media (max-width:520px){ .f-grid{grid-template-columns:1fr} }
+
+  /* ---- Freshers band + extended form fields (added for fresher applications) ---- */
+  .fresher-band{padding:26px 0 0}
+  .fr-strip{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:26px 28px;box-shadow:0 10px 30px rgba(15,76,129,.06)}
+  .fr-strip h2{font-size:1.28rem;margin:6px 0 8px}
+  .fr-strip > p{color:var(--muted);font-size:.95rem;max-width:78ch}
+  .fr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+  @media(max-width:820px){.fr-grid{grid-template-columns:1fr}}
+  .fr-card{background:var(--shaded);border:1px solid var(--line2);border-radius:12px;padding:16px 18px}
+  .fr-card h3,.fr-card b{display:block;font-size:.92rem;color:var(--ink);margin:0 0 6px;font-weight:700}
+  .fr-card p,.fr-card li{font-size:.86rem;color:var(--muted);line-height:1.55;margin:0}
+  .fr-card ul{margin:0;padding-left:18px}
+  .fr-card li{margin:5px 0}
+  .fr-card li::marker{color:var(--blue-l)}
+  .field select,.field textarea{
+    width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--txt);
+    font:inherit;font-size:.98rem;transition:border-color .16s, box-shadow .16s
+  }
+  .field select:focus,.field textarea:focus{outline:none;border-color:var(--blue-l);box-shadow:0 0 0 3px rgba(44,142,240,.16)}
+  .field select[aria-invalid="true"],.field textarea[aria-invalid="true"]{border-color:var(--err)}
+  .field textarea{resize:vertical;min-height:96px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  @media(max-width:640px){.grid2{grid-template-columns:1fr}}
+  .chk{display:flex;gap:11px;align-items:flex-start;margin:4px 0 22px}
+  .chk input[type="checkbox"]{width:18px;height:18px;margin-top:3px;accent-color:var(--blue);flex:0 0 18px}
+  .chk label{font-size:.88rem;color:var(--muted);line-height:1.5;margin:0;font-weight:500}
+  .chk label a{color:var(--blue);font-weight:600;border-bottom:1px solid var(--blue-pale)}
+  .form-note{background:var(--shaded);border:1px solid var(--line2);border-radius:10px;padding:12px 14px;font-size:.84rem;color:var(--muted);margin:0 0 20px}
 </style>
 </head>
 <body>
@@ -217,15 +245,63 @@
 
 <div class="page-hero">
   <div class="wrap">
-    <span class="tagline">Careers · Candidates</span>
+    <span class="tagline">Careers · Freshers &amp; experienced</span>
     <h1>Submit your <em>resume</em></h1>
     <p class="lead">
-      Interested in freelance, contract or managed service opportunities with RCW IT Consulting?
-      Share your details and CV using the form below. Your submission — with your CV attached —
-      is emailed directly to us at rcwittraining@gmail.com.
+      Fresher looking for your first IT role, or an experienced engineer seeking freelance, contract
+      or managed service work with <strong>RCW IT Services</strong>? Complete the form below and upload
+      your CV — your details are emailed straight to our recruitment inbox at rcwittraining@gmail.com.
     </p>
   </div>
 </div>
+
+<section class="fresher-band" aria-labelledby="freshers-heading">
+  <div class="wrap">
+    <div class="fr-strip">
+      <span class="tagline">Freshers · 0–1 year experience</span>
+      <h2 id="freshers-heading">Graduating in 2025 or 2026? Start your IT career with RCW IT Services</h2>
+      <p>We regularly take on freshers for hands-on infrastructure roles — you learn on real systems, with
+         mentoring from engineers who work in the field every week. No prior job experience is required;
+         what matters is your fundamentals, your willingness to learn and evidence that you have practised.</p>
+      <div class="fr-grid">
+        <div class="fr-card">
+          <b>Roles we hire freshers for</b>
+          <ul>
+            <li>L1 / Service Desk Engineer</li>
+            <li>Desktop &amp; End-User Support</li>
+            <li>Linux / Windows Administration trainee</li>
+            <li>Cloud (AWS, Azure) trainee</li>
+            <li>Network &amp; Security support trainee</li>
+          </ul>
+        </div>
+        <div class="fr-card">
+          <b>Make your resume stand out</b>
+          <ul>
+            <li>Academic projects and internships</li>
+            <li>Certifications or courses in progress</li>
+            <li>Home lab / practice work you can explain</li>
+            <li>Skills with tools: Linux, Windows, AWS, Azure, Intune, networking</li>
+            <li>One page, PDF, named YourName-Resume.pdf</li>
+          </ul>
+        </div>
+        <div class="fr-card">
+          <b>How it works</b>
+          <ul>
+            <li>Submit this form with your CV attached</li>
+            <li>We screen against current and upcoming openings</li>
+            <li>Shortlisted candidates get a call or email</li>
+            <li>Technical discussion is practical and fundamentals-based</li>
+            <li>Submissions stay on file for future openings</li>
+          </ul>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:16px">Practice free before you apply:
+        <a href="https://www.rcwittraining.in/cert-exams/" target="_blank" rel="noopener">exam simulators</a> and
+        <a href="https://www.rcwittraining.in/" target="_blank" rel="noopener">hands-on labs</a> at RCW IT Training
+        — a RHCSA, CCNA, AZ-104 or MD-102 practice score on your resume is a real advantage.</p>
+    </div>
+  </div>
+</section>
 
 <section class="apply">
   <div class="wrap">
@@ -233,9 +309,9 @@
 
       <div class="card">
         <div class="alert alert-success" id="successBox" hidden role="status">
-          <h2>Thank you — your resume has been submitted.</h2>
-          <p>We have received your details and CV. If your profile matches a current or upcoming requirement, we will contact you on the email address or mobile number you provided.</p>
-          <p style="margin-top:14px"><button type="button" class="btn btn-p" id="submitAnother">Submit another resume</button></p>
+          <h2>Thank you — your application has been submitted.</h2>
+          <p>We have received your details and CV. Our recruitment team reviews fresher and experienced profiles against current and upcoming openings; if yours is a match, we will contact you on the email address or mobile number you provided. Fresher applications stay on file for future trainee intakes.</p>
+          <p style="margin-top:14px"><button type="button" class="btn btn-p" id="submitAnother">Submit another application</button></p>
         </div>
 
         <div class="alert alert-error" id="errorBox" hidden role="alert">
@@ -244,7 +320,7 @@
         </div>
 
         <h2>Candidate details</h2>
-        <p class="sub">All four fields are required. Fields marked <span style="color:var(--err)">*</span> must be completed.</p>
+        <p class="sub">Fields marked <span style="color:var(--err)">*</span> must be completed. Freshers: this takes about two minutes — your CV is the most important part.</p>
 
         <!--
           FORM DELIVERY (one-time setup for the site owner):
@@ -259,11 +335,11 @@
           attachment will not be sent. Attachment limit: 10 MB total.
         -->
         <form id="resumeForm" action="https://formsubmit.co/rcwittraining@gmail.com" method="POST" enctype="multipart/form-data" novalidate>
-          <input type="hidden" name="_subject" value="New Resume Submission — RCW IT Consulting website">
+          <input type="hidden" name="_subject" value="New Resume Submission — RCW IT Services careers page">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_captcha" value="true">
           <input type="hidden" name="_next" value="https://itconsulting.rcwittraining.in/submit-resume.html?submitted=1">
-          <input type="hidden" name="_autoresponse" value="Thank you for submitting your resume to RCW IT Consulting. We have received your details and CV. If your profile matches a current or upcoming requirement, we will contact you on the email address or mobile number you provided.">
+          <input type="hidden" name="_autoresponse" value="Thank you for submitting your resume to RCW IT Services. We have received your details and CV. Our recruitment team reviews fresher and experienced profiles against current and upcoming openings, and we will contact you on the email address or mobile number you provided if your profile matches.">
           <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 
           <div class="field">
@@ -285,6 +361,105 @@
             <p class="error" id="err-mobile">Please enter a valid mobile number (10–15 digits, country code included).</p>
           </div>
 
+
+          <div class="grid2">
+            <div class="field">
+              <label for="candidate-position">I am applying as <span class="req" aria-hidden="true">*</span></label>
+              <select id="candidate-position" name="applying_as" required aria-describedby="err-position">
+                <option value="">Please select…</option>
+                <option value="Fresher — 0 to 1 year experience">Fresher — 0 to 1 year experience</option>
+                <option value="Experienced — 1 to 3 years">Experienced — 1 to 3 years</option>
+                <option value="Experienced — 3 to 6 years">Experienced — 3 to 6 years</option>
+                <option value="Experienced — 6+ years">Experienced — 6+ years</option>
+                <option value="Freelance / contract">Freelance / contract</option>
+              </select>
+              <p class="error" id="err-position">Please tell us whether you are applying as a fresher or an experienced candidate.</p>
+            </div>
+            <div class="field">
+              <label for="candidate-status">Current status <span class="req" aria-hidden="true">*</span></label>
+              <select id="candidate-status" name="current_status" required aria-describedby="err-status">
+                <option value="">Please select…</option>
+                <option value="Final-year student">Final-year student</option>
+                <option value="Recent graduate">Recent graduate</option>
+                <option value="Post-graduate student / graduate">Post-graduate student / graduate</option>
+                <option value="Working professional">Working professional</option>
+                <option value="Career switch">Career switch</option>
+                <option value="Other">Other</option>
+              </select>
+              <p class="error" id="err-status">Please select your current status.</p>
+            </div>
+          </div>
+
+          <div class="grid2">
+            <div class="field">
+              <label for="candidate-college">College / University <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="candidate-college" name="college" placeholder="e.g. Anna University, Chennai" maxlength="120" aria-describedby="hint-college err-college">
+              <p class="hint" id="hint-college">Required for fresher applications; experienced candidates may enter their highest qualification institute.</p>
+              <p class="error" id="err-college">Please enter your college or university name.</p>
+            </div>
+            <div class="field">
+              <label for="candidate-qualification">Highest qualification</label>
+              <select id="candidate-qualification" name="qualification">
+                <option value="">Please select…</option>
+                <option value="B.E / B.Tech">B.E / B.Tech</option>
+                <option value="B.Sc / BCA / B.Com">B.Sc / BCA / B.Com</option>
+                <option value="M.E / M.Tech / MCA / M.Sc">M.E / M.Tech / MCA / M.Sc</option>
+                <option value="Diploma / ITI">Diploma / ITI</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid2">
+            <div class="field">
+              <label for="candidate-gradyear">Graduation / passing year</label>
+              <select id="candidate-gradyear" name="graduation_year">
+                <option value="">Please select…</option>
+                <option value="2028 (pursuing)">2028 (pursuing)</option>
+                <option value="2027 (pursuing)">2027 (pursuing)</option>
+                <option value="2026 (pursuing)">2026 (pursuing)</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023 or earlier">2023 or earlier</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="candidate-role">Preferred role</label>
+              <select id="candidate-role" name="preferred_role">
+                <option value="Any suitable role">Any suitable role</option>
+                <option value="L1 / Service Desk Engineer">L1 / Service Desk Engineer</option>
+                <option value="Desktop & End-User Support">Desktop &amp; End-User Support</option>
+                <option value="Linux / Windows Administration (trainee)">Linux / Windows Administration (trainee)</option>
+                <option value="Cloud trainee (AWS / Azure)">Cloud trainee (AWS / Azure)</option>
+                <option value="Network / Security support (trainee)">Network / Security support (trainee)</option>
+                <option value="Freelance / contract project">Freelance / contract project</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="candidate-skills">Key skills <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="candidate-skills" name="skills" placeholder="e.g. Linux, Windows Server, AWS, Intune, CCNA, Python" required maxlength="200" aria-describedby="hint-skills err-skills">
+            <p class="hint" id="hint-skills">Comma-separated. Include tools you have actually used, plus any certifications (RHCSA, CCNA, AZ-104, MD-102…).</p>
+            <p class="error" id="err-skills">Please list at least a couple of your key skills.</p>
+          </div>
+
+          <div class="grid2">
+            <div class="field">
+              <label for="candidate-location">Current location (city)</label>
+              <input type="text" id="candidate-location" name="location" placeholder="e.g. Chennai" maxlength="80" autocomplete="address-level2">
+            </div>
+            <div class="field">
+              <label for="candidate-links">LinkedIn / GitHub / portfolio</label>
+              <input type="url" id="candidate-links" name="portfolio_link" placeholder="https://www.linkedin.com/in/yourname" maxlength="200" aria-describedby="err-links">
+              <p class="error" id="err-links">Please enter a full URL starting with https:// (or leave the field empty).</p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="candidate-message">Anything else we should know? (optional)</label>
+            <textarea id="candidate-message" name="message" maxlength="600" placeholder="e.g. available to join immediately, open to shift work, strongest in Linux troubleshooting…"></textarea>
+          </div>
           <div class="field">
             <label for="candidate-cv">Upload CV <span class="req" aria-hidden="true">*</span></label>
             <div class="file-box" id="fileBox">
@@ -299,11 +474,17 @@
             <p class="error" id="err-cv">Please upload your CV (PDF, DOC, DOCX, RTF, TXT or ODT, up to 10 MB).</p>
           </div>
 
-          <p class="privacy">By submitting this form, you agree that your name, email address, mobile number and CV will be emailed to RCW IT Consulting at rcwittraining@gmail.com and used only to assess your suitability for current or upcoming opportunities. Your details are not sold or shared with third parties for marketing.</p>
+          <div class="chk">
+            <input type="checkbox" id="candidate-consent" name="consent" value="Yes — resume may be kept for future openings" required aria-describedby="err-consent">
+            <label for="candidate-consent">I confirm the information above is accurate, and I consent to RCW IT Services storing this application (details and CV) for recruitment purposes, including consideration for future openings. <span class="req" aria-hidden="true">*</span></label>
+          </div>
+          <p class="error" id="err-consent">Please tick the consent box before submitting.</p>
+
+          <p class="privacy">Your name, email address, mobile number, application details and CV are emailed to RCW IT Services at rcwittraining@gmail.com and used only to assess your suitability for current or upcoming opportunities. Your details are not sold or shared with third parties for marketing. You can ask us to delete your application at any time by emailing <a href="mailto:rcwittraining@gmail.com?subject=Delete%20my%20resume%20application">rcwittraining@gmail.com</a>.</p>
 
           <div class="submit-row">
             <button type="submit" class="btn btn-p" id="submitBtn">
-              Submit Resume
+              Submit Application
               <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </button>
             <span class="submit-note">You may see a quick verification step before your submission is sent.</span>
@@ -316,7 +497,7 @@
           <h3>What happens next</h3>
           <ol class="steps">
             <li><span class="n">1</span><b>You submit</b>Your details and CV are emailed to rcwittraining@gmail.com as soon as you submit.</li>
-            <li><span class="n">2</span><b>We review</b>Your resume is reviewed against current and upcoming freelance, contract and managed service requirements.</li>
+            <li><span class="n">2</span><b>We review</b>Your resume is reviewed against current and upcoming trainee, freelance, contract and managed service requirements.</li>
             <li><span class="n">3</span><b>We contact you</b>If your profile is a suitable match, we will reach out on the email address or mobile number you provided.</li>
           </ol>
         </div>
@@ -326,15 +507,16 @@
           <ul class="tips">
             <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Use a PDF CV where possible (max 10 MB).</li>
             <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Double-check your email address and mobile number — we can only reply using these.</li>
-            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Make sure your CV shows your current role, key skills and contact details.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Freshers: a one-page resume with projects, internships, certifications and your skills list works best.</li>
+            <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg> Name the file like <em>YourName-Resume.pdf</em> so it is easy to find and route.</li>
           </ul>
         </div>
 
         <div class="side-card">
           <h3>Prefer email?</h3>
           <p>If the upload does not work for you, email your CV directly to
-            <a href="mailto:rcwittraining@gmail.com?subject=Resume%20Submission%20—%20RCW%20IT%20Consulting">rcwittraining@gmail.com</a>
-            with your name and mobile number in the message.</p>
+            <a href="mailto:rcwittraining@gmail.com?subject=Resume%20Submission%20—%20RCW%20IT%20Services">rcwittraining@gmail.com</a>
+            with your name, mobile number and a note that you are applying as a fresher (or the role you want).</p>
           <p style="margin-top:14px">For consulting enquiries (not applications), please use the
             <a href="index.html#contact">Get in touch</a> section instead.</p>
         </div>
@@ -403,6 +585,12 @@
     var nameInput=document.getElementById('candidate-name');
     var emailInput=document.getElementById('candidate-email');
     var mobileInput=document.getElementById('candidate-mobile');
+    var positionInput=document.getElementById('candidate-position');
+    var statusInput=document.getElementById('candidate-status');
+    var collegeInput=document.getElementById('candidate-college');
+    var skillsInput=document.getElementById('candidate-skills');
+    var linksInput=document.getElementById('candidate-links');
+    var consentInput=document.getElementById('candidate-consent');
     var cvInput=document.getElementById('candidate-cv');
     var fileBox=document.getElementById('fileBox');
     var fileInfo=document.getElementById('fileInfo');
@@ -427,6 +615,20 @@
       var ok=shapeOk && digits.length>=10 && digits.length<=15;
       return setError(mobileInput,'err-mobile', !ok);
     }
+    function validatePosition(){ return setError(positionInput,'err-position', !positionInput.value); }
+    function validateStatus(){ return setError(statusInput,'err-status', !statusInput.value); }
+    function validateCollege(){
+      var fresher=positionInput.value.indexOf('Fresher')===0;
+      var bad=collegeInput.value.trim().length<2 && fresher;
+      return setError(collegeInput,'err-college', bad);
+    }
+    function validateSkills(){ return setError(skillsInput,'err-skills', skillsInput.value.trim().length<2); }
+    function validateLinks(){
+      var v=linksInput.value.trim();
+      var ok = v==='' || /^https?:\/\/[^\s.]+\.[^\s]{2,}$/i.test(v);
+      return setError(linksInput,'err-links', !ok);
+    }
+    function validateConsent(){ return setError(consentInput,'err-consent', !consentInput.checked); }
     function fileErrorMessage(){
       if(!cvInput.files || !cvInput.files.length){return 'Please upload your CV (PDF, DOC, DOCX, RTF, TXT or ODT, up to 10 MB).';}
       var f=cvInput.files[0];
@@ -456,6 +658,12 @@
     nameInput.addEventListener('blur',validateName);
     emailInput.addEventListener('blur',validateEmail);
     mobileInput.addEventListener('blur',validateMobile);
+    positionInput.addEventListener('change',function(){ validatePosition(); validateCollege(); });
+    statusInput.addEventListener('change',validateStatus);
+    collegeInput.addEventListener('blur',validateCollege);
+    skillsInput.addEventListener('blur',validateSkills);
+    linksInput.addEventListener('blur',validateLinks);
+    consentInput.addEventListener('change',validateConsent);
     cvInput.addEventListener('change',function(){showFileInfo(); validateCv();});
 
     ['dragenter','dragover'].forEach(function(ev){
@@ -473,7 +681,9 @@
     });
 
     form.addEventListener('submit',function(e){
-      var results=[validateName(),validateEmail(),validateMobile(),validateCv()];
+      var results=[validateName(),validateEmail(),validateMobile(),
+                   validatePosition(),validateStatus(),validateCollege(),
+                   validateSkills(),validateLinks(),validateConsent(),validateCv()];
       var ok=results.every(Boolean);
       if(!ok){
         e.preventDefault();
@@ -485,7 +695,7 @@
       }
       errorBox.hidden=true;
       submitBtn.disabled=true;
-      submitBtn.textContent='Submitting… please wait while your CV uploads';
+      submitBtn.textContent='Submitting… please wait while your CV uploads (do not close this page)';
     });
 
     // Returned from FormSubmit via ?submitted=1
@@ -502,6 +712,10 @@
       form.hidden=false;
       form.reset();
       showFileInfo();
+      [positionInput,statusInput,collegeInput,skillsInput,linksInput,consentInput].forEach(function(el){
+        el.removeAttribute('aria-invalid');
+      });
+      document.querySelectorAll('.error.show').forEach(function(el){el.classList.remove('show');});
       nameInput.focus();
     });
   })();
