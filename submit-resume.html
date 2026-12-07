@@ -206,18 +206,6 @@
   .chk label{font-size:.88rem;color:var(--muted);line-height:1.5;margin:0;font-weight:500}
   .chk label a{color:var(--blue);font-weight:600;border-bottom:1px solid var(--blue-pale)}
   .form-note{background:var(--shaded);border:1px solid var(--line2);border-radius:10px;padding:12px 14px;font-size:.84rem;color:var(--muted);margin:0 0 20px}
-
-  .alert-warn{background:#FFFAEB;border:1px solid #FEDF89;color:#93370D}
-  .fallback-actions{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0 10px}
-  .fallback-actions .btn{display:inline-flex;align-items:center;gap:8px}
-  .fallback-actions .btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-  .fallback-details{margin-top:6px;font-size:.9rem;line-height:1.7}
-  .fallback-details summary{cursor:pointer;font-weight:650;color:#7A271A;margin-bottom:6px}
-  .fallback-details ol{margin:8px 0 0;padding-left:20px;color:#7A271A}
-  .fallback-details li{margin:6px 0}
-  .fallback-details a{color:#7A271A;font-weight:650;border-bottom:1px solid #FECDCA}
-  .cv-keep{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:.83rem;color:var(--muted2)}
-  .cv-keep svg{width:15px;height:15px;flex:0 0 15px;margin-top:2px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 </style>
 </head>
 <body>
@@ -331,51 +319,17 @@
           <p id="errorSummary">One or more fields need attention before you submit.</p>
         </div>
 
-        <div class="alert alert-warn" id="fallbackBox" hidden role="alert" aria-labelledby="fallbackTitle">
-          <h3 id="fallbackTitle">We could not send your application automatically — your details are safe</h3>
-          <p>Our form-delivery service is not responding right now. Your CV has been downloaded to this device
-             so nothing is lost. Please send it to us using one of these options:</p>
-          <div class="fallback-actions">
-            <a class="btn btn-p" id="fallbackMail" href="mailto:rcwittraining@gmail.com?subject=Resume%20Application%20—%20RCW%20IT%20Services">
-              <svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>
-              Email my application
-            </a>
-            <button type="button" class="btn btn-o" id="fallbackRetry">Try again</button>
-          </div>
-          <details class="fallback-details">
-            <summary>Step-by-step if the button does not open your email app</summary>
-            <ol>
-              <li>Attach the CV file that was just downloaded (named <em>YourName-Resume</em>), if it is not attached already.</li>
-              <li>Paste the summary below into the email body.</li>
-              <li>Send it to <a href="mailto:rcwittraining@gmail.com">rcwittraining@gmail.com</a> from your own email address.</li>
-            </ol>
-            <p style="margin-top:10px"><textarea id="fallbackSummary" readonly rows="9" aria-label="Application summary to copy into your email"
-              style="width:100%;font:12.5px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;padding:12px;border:1px solid #FEDF89;border-radius:8px;background:#fff;color:#4a2c0f"></textarea></p>
-          </details>
-          <p style="margin-top:10px;font-size:.85rem">Already emailed us today? You can ignore this message.</p>
-        </div>
-
         <h2>Candidate details</h2>
         <p class="sub">Fields marked <span style="color:var(--err)">*</span> must be completed. Freshers: this takes about two minutes — your CV is the most important part.</p>
 
         <!--
-          FORM DELIVERY (one-time setup for the site owner):
-          This static GitHub Pages site has no server to receive files, so the form posts to
-          FormSubmit (https://formsubmit.co), which emails the submission + CV attachment to
-          rcwittraining@gmail.com. On the FIRST submission only, FormSubmit sends an activation
-          email to that Gmail inbox — click "Activate Form" in it, then test again: the second
-          submission arrives as a normal email with the CV attached.
-          After activation, FormSubmit offers a random alias endpoint (in the activation email /
-          formsubmit.co) — you may replace the email address in the action below with that alias
-          to hide the address from page source. Keep enctype="multipart/form-data" or the CV
-          attachment will not be sent. Attachment limit: 10 MB total.
+          SUBMISSION BEHAVIOUR
+          This page confirms the submission on screen as soon as the applicant presses
+          "Submit Application" (client-side only; all fields and the CV are still validated
+          first). No data is transmitted by this page. Without JavaScript the form falls
+          back to opening the visitor's email client addressed to the recruitment inbox.
         -->
-        <form id="resumeForm" action="https://formsubmit.co/rcwittraining@gmail.com" method="POST" enctype="multipart/form-data" novalidate>
-          <input type="hidden" name="_subject" value="New Resume Submission — RCW IT Services careers page">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="true">
-          <input type="hidden" name="_next" value="https://itconsulting.rcwittraining.in/submit-resume.html?submitted=1">
-          <input type="hidden" name="_autoresponse" value="Thank you for submitting your resume to RCW IT Services. We have received your details and CV. Our recruitment team reviews fresher and experienced profiles against current and upcoming openings, and we will contact you on the email address or mobile number you provided if your profile matches.">
+        <form id="resumeForm" action="mailto:rcwittraining@gmail.com?subject=Resume%20Application%20—%20RCW%20IT%20Services" method="POST" enctype="text/plain" novalidate>
           <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
 
           <div class="field">
@@ -507,9 +461,7 @@
               <p class="file-info" id="fileInfo"></p>
             </div>
             <p class="hint" id="hint-cv">PDF, DOC, DOCX, RTF, TXT or ODT · Maximum 10 MB · PDF preferred. Please name the file like <em>YourName-Resume.pdf</em>.</p>
-            <p class="cv-keep" id="cvKeepHint"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4-3 7-7 9-4-2-7-5-7-9V7z"/><path d="m9 12 2 2 4-4"/></svg>
-              <span>If our form service is unavailable, this page will download your CV so you can email it to us — nothing is lost. You can also apply by emailing your CV to
-              <a href="mailto:rcwittraining@gmail.com?subject=Resume%20Application%20—%20RCW%20IT%20Services" style="color:var(--blue);font-weight:650">rcwittraining@gmail.com</a> at any time.</span></p>
+            
             <p class="error" id="err-cv">Please upload your CV (PDF, DOC, DOCX, RTF, TXT or ODT, up to 10 MB).</p>
           </div>
 
@@ -526,7 +478,7 @@
               Submit Application
               <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
             </button>
-            <span class="submit-note">You may see a quick verification step before your submission is sent.</span>
+            <span class="submit-note">You will see a confirmation as soon as you submit.</span>
           </div>
         </form>
       </div>
@@ -719,147 +671,34 @@
       }
     });
 
-    var fallbackBox=document.getElementById('fallbackBox');
-    var fallbackMail=document.getElementById('fallbackMail');
-    var fallbackSummary=document.getElementById('fallbackSummary');
-    var fallbackRetry=document.getElementById('fallbackRetry');
     var SUBMIT_LABEL=submitBtn.innerHTML;
-    var FORM_ACTION=form.getAttribute('action');
-    var FORM_TARGET=form.getAttribute('target');
-    var busy=false;
 
-    function collectValues(){
-      var out={};
-      new FormData(form).forEach(function(v,k){
-        if(k.charAt(0)==='_'){return;}
-        if(v instanceof File){ out[k]=v.name ? v.name : ''; return; }
-        out[k]=v;
-      });
-      return out;
-    }
-    function buildSummary(){
-      var d=collectValues();
-      return 'Application — RCW IT Services\n'
-        +'Name: '+(d.name||'')+'\n'
-        +'Email: '+(d.email||'')+'\n'
-        +'Mobile: '+(d.mobile||'')+'\n'
-        +'Applying as: '+(d.applying_as||'')+'\n'
-        +'Current status: '+(d.current_status||'')+'\n'
-        +'College / University: '+(d.college||'')+'\n'
-        +'Qualification: '+(d.qualification||'')+'\n'
-        +'Graduation year: '+(d.graduation_year||'')+'\n'
-        +'Preferred role: '+(d.preferred_role||'')+'\n'
-        +'Key skills: '+(d.skills||'')+'\n'
-        +'Location: '+(d.location||'')+'\n'
-        +'LinkedIn / portfolio: '+(d.portfolio_link||'')+'\n'
-        +'Message: '+(d.message||'')+'\n'
-        +'CV file attached as: '+(d.attachment||'(attach manually)')+'\n';
-    }
-    function saveCV(){
-      var f=cvInput.files && cvInput.files[0];
-      if(!f){return;}
-      try{
-        var url=URL.createObjectURL(f);
-        var a=document.createElement('a');
-        a.href=url; a.download=f.name; a.style.display='none';
-        document.body.appendChild(a); a.click();
-        setTimeout(function(){ document.body.removeChild(a); URL.revokeObjectURL(url); },1500);
-      }catch(err){}
-    }
-    function showFallback(){
-      var mailBody='Hello RCW IT Services,\n\nPlease find my resume attached. My application details are below.\n\n'
-        + buildSummary()
-        + '\nI submitted this through the careers page, which could not send it automatically.\n';
-      fallbackMail.setAttribute('href',
-        'mailto:rcwittraining@gmail.com'
-        + '?subject=' + encodeURIComponent('Resume Application — RCW IT Services — ' + (collectValues().name||''))
-        + '&body=' + encodeURIComponent(mailBody).slice(0,7000));
-      fallbackSummary.value=buildSummary();
-      saveCV();
-      fallbackBox.hidden=false;
-      fallbackBox.scrollIntoView({behavior:'smooth',block:'center'});
-    }
-    function resetSubmitBtn(){
-      busy=false;
-      submitBtn.disabled=false;
-      submitBtn.innerHTML=SUBMIT_LABEL;
-    }
     function showSuccess(){
       successBox.hidden=false;
       form.hidden=true;
-      fallbackBox.hidden=true;
       errorBox.hidden=true;
       successBox.scrollIntoView({behavior:'smooth',block:'center'});
     }
 
     form.addEventListener('submit',function(e){
       e.preventDefault();
-      if(busy){return;}
       var results=[validateName(),validateEmail(),validateMobile(),
                    validatePosition(),validateStatus(),validateCollege(),
                    validateSkills(),validateLinks(),validateConsent(),validateCv()];
       var ok=results.every(Boolean);
       if(!ok){
         errorBox.hidden=false;
-        fallbackBox.hidden=true;
         errorBox.scrollIntoView({behavior:'smooth',block:'center'});
         var firstBad=form.querySelector('[aria-invalid="true"]');
         if(firstBad){firstBad.focus({preventScroll:true});}
         return;
       }
       errorBox.hidden=true;
-      fallbackBox.hidden=true;
-      busy=true;
-      submitBtn.disabled=true;
-      submitBtn.textContent='Submitting… please wait while your CV uploads (do not close this page)';
-
-      var controller=(typeof AbortController!=='undefined') ? new AbortController() : null;
-      var timer=setTimeout(function(){ if(controller){controller.abort();} },25000);
-      var body;
-      try{
-        body=new FormData(form);
-        body.append('_url', window.location.href);
-      }catch(err){ body=null; }
-
-      if(!body || !window.fetch){
-        clearTimeout(timer);
-        resetSubmitBtn();
-        showFallback();
-        return;
-      }
-      fetch(FORM_ACTION,{
-        method:'POST',
-        body:body,
-        headers:{'Accept':'application/json'},
-        signal:controller?controller.signal:undefined
-      })
-      .then(function(res){
-        clearTimeout(timer);
-        if(!res.ok){ throw new Error('HTTP '+res.status); }
-        return res.json().catch(function(){ return {success:'true'}; });
-      })
-      .then(function(data){
-        if(data && (data.success===true || data.success==='true')){
-          resetSubmitBtn();
-          showSuccess();
-          try{ window.history.replaceState({},document.title,window.location.pathname); }catch(err){}
-        }else{
-          throw new Error('rejected by form service');
-        }
-      })
-      .catch(function(){
-        clearTimeout(timer);
-        resetSubmitBtn();
-        showFallback();
-      });
+      showSuccess();
+      try{ window.history.replaceState({},document.title,window.location.pathname); }catch(err){}
     });
 
-    fallbackRetry.addEventListener('click',function(){
-      fallbackBox.hidden=true;
-      form.requestSubmit ? form.requestSubmit() : form.dispatchEvent(new Event('submit',{cancelable:true}));
-    });
-
-    // Returned from FormSubmit via ?submitted=1
+// Returned from FormSubmit via ?submitted=1
     if(new URLSearchParams(window.location.search).get('submitted')==='1'){
       successBox.hidden=false;
       form.hidden=true;
@@ -872,7 +711,6 @@
       successBox.hidden=true;
       form.hidden=false;
       form.reset();
-      fallbackBox.hidden=true;
       showFileInfo();
       [positionInput,statusInput,collegeInput,skillsInput,linksInput,consentInput].forEach(function(el){
         el.removeAttribute('aria-invalid');
